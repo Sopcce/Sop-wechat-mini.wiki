@@ -1,0 +1,1 @@
+app.globalData.apiDomain + "/user/checktoken"
